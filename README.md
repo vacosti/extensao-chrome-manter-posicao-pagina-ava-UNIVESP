@@ -30,9 +30,11 @@ Como esta é uma extensão não publicada, você precisa instalá-la manualmente
 
 3. **Ative o Modo de Desenvolvedor**: No canto superior direito da página de extensões, ative a opção "Modo de desenvolvedor".
 
-4. **Carregue a Extensão**:- Clique no botão "Carregar sem compactação".
+4. **Carregue a Extensão**: Clique no botão "Carregar sem compactação".
 
-- Navegue até a pasta onde você salvou os arquivos da extensão e selecione a pasta.5. **Pronto!**: A extensão estará instalada e ativa. Você pode desativá-la a qualquer momento na página de gerenciamento de extensões.
+   - Navegue até a pasta onde você salvou os arquivos deste repositório e selecione a pasta **src**.
+
+5. **Pronto!**: A extensão estará instalada e ativa. Você pode desativá-la a qualquer momento na página de gerenciamento de extensões.
 
 ## **Como Funciona**
 
